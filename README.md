@@ -1,4 +1,4 @@
-def to_uppercase(text):
+def to_uppercase(tex):
     return text.upper()
 
 def to_lowercase(text):
